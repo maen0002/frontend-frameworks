@@ -15,6 +15,7 @@
         const likebutton = () => {
             const b = document.createElement("button")
             b.innerHTML = `<span> 🔥 Like </span>`
+            b.classList.add("w3-button", "w3-theme-d1", "w3-margin-bottom")
             document.querySelector("body").appendChild(b)
 
             const span = b.querySelector("span");
