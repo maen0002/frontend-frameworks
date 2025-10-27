@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LikeKnap</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="like-knap.js"></script>
+</head>
+
+<body>
+    <script>
+
+        const likebutton = () => {
+            const b = document.createElement("button")
+            b.innerHTML = `<span> 🔥 Like </span>`
+            document.querySelector("body").appendChild(b)
+
+            const span = b.querySelector("span");
+
+            let likes = 0;
+
+            b.addEventListener("click", () => {
+                likes++;
+                span.innerHTML = `🔥 Like ${likes}`;
+            })
+        };
+
+        likebutton();
+        likebutton();
+        likebutton();
+        likebutton();
+
+
+    </script>
+
+</body>
+
+</html>
